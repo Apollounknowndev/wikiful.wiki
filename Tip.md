@@ -1,4 +1,4 @@
-Tips are popups on the top right of the screen (like advancements and recipes) that can be used to give the player introductory information on features. These tips will display based on [event triggers]().
+Tips are popups on the top right of the screen (like advancements and recipes) that can be used to give the player introductory information on features. These tips will display based on [event triggers](Event-Triggers).
 
 ---
 
@@ -29,7 +29,7 @@ Tips are popups on the top right of the screen (like advancements and recipes) t
 }
 ```
 
-- `trigger`: An [event trigger]() that will display the tip when fired.
+- `trigger`: An [event trigger](Event-Triggers) that will display the tip when fired.
 - `sprite`: An id for a gui sprite for the tip background. Defaults to `wikiful:tip/default`, the advancement-styled background. You can use `wikiful:tip/console` to get a background styled like the Legacy Console Edition tooltips.
 - `width`: The width of the tip. Defaults to 240.
 - `padding`: The amount of padding for the body in each direction on the tip. Defaults to 12.
