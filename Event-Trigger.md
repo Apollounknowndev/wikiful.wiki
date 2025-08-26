@@ -2,7 +2,7 @@ Wikiful introduces a simple event system for unlocking tips, wiki pages, and ind
 
 ---
 
-`any_of`
+### `any_of`
 
 Holds multiple triggers. If any trigger inside triggers, this triggers.
 
@@ -17,7 +17,7 @@ Holds multiple triggers. If any trigger inside triggers, this triggers.
 
 ---
 
-`hit_block`
+### `hit_block`
 
 Fires when a block is hit (left click).
 
@@ -37,7 +37,7 @@ Fires when a block is hit (left click).
 
 ---
 
-`inventory_changed`
+### `inventory_changed`
 
 Fired when the player's inventory changes.
 
@@ -58,7 +58,7 @@ Fired when the player's inventory changes.
 
 ---
 
-`location_changed`
+### `location_changed`
 
 Fires when the player's location changes.
 
