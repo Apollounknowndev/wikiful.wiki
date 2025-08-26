@@ -1,5 +1,7 @@
 Tips are popups on the top right of the screen (like advancements and recipes) that can be used to give the player introductory information on features. These tips will display based on [event triggers](Event-Triggers).
 
+Tips are stored in the `wikiful/tip` folder of the `data/(namespace)` folder. This means that a tip with the identifier `foo:bar` is stored in `data/foo/wikiful/tip/bar.json`.
+
 ---
 
 ```json
