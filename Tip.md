@@ -18,6 +18,7 @@ Tips are popups on the top right of the screen (like advancements and recipes) t
       "text": "Cornflower",
       "color": "#788dff"
     },
+    2,
     "A small blue flower that can be crafted into blue dye.",
     {
       "type": "wikiful:item",
