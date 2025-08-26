@@ -34,4 +34,4 @@ Tips are popups on the top right of the screen (like advancements and recipes) t
 - `width`: The width of the tip. Defaults to 240.
 - `padding`: The amount of padding for the body in each direction on the tip. Defaults to 12.
 - `display_time_multiplier`: A multiplier on the display time of the tip. Defaults to 1.
-- `body`: A list of [body elements]().
+- `body`: A list of [body elements](Body-Elements).
