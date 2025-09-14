@@ -2,7 +2,7 @@ Wiki sections can be defined separately from the base wiki pages. This unlocks t
 1. The ability to make individual sections on a wiki accessible upon an [event trigger](Event-Triggers) being fired.
 2. The ability to add new sections to wiki pages from other mods, allowing cross-mod information on pages.
 
-Wiki sections are stored in the `wikiful/wiki_section` folder of the `data/(namespace)` folder. This means that a wiki page with the identifier `foo:bar` is stored in `data/foo/wikiful/wiki_section/bar.json`.
+Wiki sections are stored in the `wikiful/section` folder of the `data/(namespace)` folder. This means that a wiki page with the identifier `foo:bar` is stored in `data/foo/wikiful/section/bar.json`.
 
 ---
 
