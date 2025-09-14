@@ -1,6 +1,6 @@
 Wiki Pages are accessible via the `Wiki` button on the pause menu, not bound to in-game items. Similar to tips, they can be configured to only display once an [event trigger](Event-Triggers) is fired.
 
-Wiki pages are stored in the `wikiful/wiki_page` folder of the `data/(namespace)` folder. This means that a wiki page with the identifier `foo:bar` is stored in `data/foo/wikiful/wiki_page/bar.json`.
+Wiki pages are stored in the `wikiful/page` folder of the `data/(namespace)` folder. This means that a wiki page with the identifier `foo:bar` is stored in `data/foo/wikiful/page/bar.json`.
 
 ---
 
